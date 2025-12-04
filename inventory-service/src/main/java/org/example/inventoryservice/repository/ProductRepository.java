@@ -1,4 +1,10 @@
 package org.example.inventoryservice.repository;
 
-public interface ProductRepository {
+import org.springframework.data.jpa.repository.JpaRepository;
+import org.springframework.data.rest.core.annotation.RepositoryRestResource;
+import org.example.inventoryservice.entities.Product;
+
+@RepositoryRestResource
+public interface ProductRepository extends JpaRepository<Product, String> {
+
 }
